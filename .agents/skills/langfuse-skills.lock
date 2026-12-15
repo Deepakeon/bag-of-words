@@ -1,0 +1,13 @@
+{
+  "lockVersion": 1,
+  "skills": [
+    {
+      "path": "fast-learning",
+      "name": "fast-learning",
+      "selector": {
+        "label": "latest"
+      },
+      "version": 1
+    }
+  ]
+}
